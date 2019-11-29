@@ -50,7 +50,7 @@ La landing de metodologías nos sirve para crear metodologías de trabajo asocia
 
 El dashboard nos devuelve una versión ejecutiva del estado de las auditorias a nivel global, ya puede ser por estado de las mismas, como por criticidad, etc.
 
-## 7 Base De Conocimiento
+## 7 knowledge
 
 La base de conocimiento es disponer de ejemplos de como arreglar las vulnerabilidades mas comunes, esto ayuda a el equipo de desarrollo a la par que los empodera a nivel de seguridad para futuros desarrollos, a su vez, facilita la documentación por parte del auditor. 
 
