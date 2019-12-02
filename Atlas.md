@@ -14,6 +14,7 @@ Altas dispone de una interfaz simple que consta de los siguientes módulos:
 5. Methodologies
 6. Dashboard 
 7. Base de Conocimiento
+8. Sísifo 
 
 
 ## 1 Administration
@@ -53,6 +54,10 @@ El dashboard nos devuelve una versión ejecutiva del estado de las auditorias a 
 ## 7 knowledge
 
 La base de conocimiento es disponer de ejemplos de como arreglar las vulnerabilidades mas comunes, esto ayuda a el equipo de desarrollo a la par que los empodera a nivel de seguridad para futuros desarrollos, a su vez, facilita la documentación por parte del auditor. 
+
+## 8 Sísifo
+
+Sísifo es un proyecto Open Source desarrollado en el Hackathon Cybercamp 2019 que devuelve un informe de vulnerabilidades filtrado en base a una URL y un tipo de vulnerabilidad.
 
 
 
